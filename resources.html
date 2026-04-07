@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>AS Financial Services – Top Bar</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="resources.css" />
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="topbar">
+
+        <div class="topbar-left">
+            <a href="tel:+919767681792">📞+91-97676 81792</a>
+           <a href="mailto:asfinancialservices52@gmail.com">✉️ asfinancialservices52@gmail.com</a>
+             <a href="https://maps.app.goo.gl/VCkx4aaWatEnSScSA">🏦 Branch Locator</a>
+        </div>
+
+        <div class="topbar-right">
+            <div class="lang-select">
+                🌐
+                <select id="langSelector">
+                    <option>ENGLISH</option>
+                    <option>MARATHI</option>
+                    <option>HINDI</option>
+                </select>
+            </div>
+
+            <a href="/client-portal">🔒 Client Login</a>
+        </div>
+
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <!-- Logo -->
+            <div class="nav-logo">
+                <img src="Images/logo.jpeg" alt="AS Financial Services Logo">
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="Resource.html">Resources</a></li>
+
+                <!-- <li class="dropdown">
+                    <a href="service.html">Services ▾</a>
+                     <ul class="dropdown-menu">
+                        <li><a href="#">Personal Banking</a></li>
+                        <li><a href="#">Business Banking</a></li>
+                        <li><a href="#">Wealth Management</a></li>
+                        <li><a href="#">Corporate Solutions</a></li>
+                    </ul> 
+                </li>
+
+                <li class="dropdown">
+                    <a href="#">Resources ▾</a>
+                     <ul class="dropdown-menu">
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Calculators</a></li>
+                        <li><a href="#">Guides</a></li>
+                     </ul>
+                </li> -->
+
+                <li><a href="contact.html">Contact</a></li>
+
+               <!-- apply-now -->
+                <li><a href="#applyModal" class="cta-btn" style="color:#fff; background-color:var(--orange);border-radius: 16px;"
+   onmouseover="this.style.color='#fff'; this.style.backgroundColor='#003b73 ';"
+   onmouseout="this.style.color='#fff'; this.style.backgroundColor='var(--orange)';">Apply Now</a></li>
+
+            </ul>
+
+            <!-- Hamburger -->
+            <div class="nav-toggle" id="navToggle">
+                ☰
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- ⭐ FEATURED RESOURCES SECTION ⭐ -->
+    <section class="featured-resources reveal">
+        <h2 class="fr-title">Featured Resources (Top Highlights)</h2>
+        <p class="fr-subtitle">Explore our most important and helpful financial resources.</p>
+
+        <div class="fr-container">
+
+            <!-- Resource 1 -->
+            <div class="fr-card">
+                <div class="fr-icon">📘</div>
+                <h3>Loan Eligibility Guide</h3>
+                <p>Understand the complete eligibility checklist before applying for any loan.</p>
+                <a href="#" class="fr-link">Read More →</a>
+            </div>
+
+            <!-- Resource 2 -->
+            <div class="fr-card">
+                <div class="fr-icon">📋</div>
+                <h3>Financial Planning Checklist</h3>
+                <p>A step-by-step guide to manage your finances and plan for long-term stability.</p>
+                <a href="#" class="fr-link">View Checklist →</a>
+            </div>
+
+            <!-- Resource 3 -->
+            <div class="fr-card">
+                <div class="fr-icon">🚀</div>
+                <h3>Business Funding Roadmap</h3>
+                <p>Learn how to prepare your documents and secure funding for your business.</p>
+                <a href="#" class="fr-link">Open Guide →</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ⭐ RESOURCE CATEGORIES SECTION ⭐ -->
+    <section class="resource-categories reveal" id="resource-categories">
+        <h2 class="rc-title">Resource Categories</h2>
+        <p class="rc-subtitle">Explore our main resource categories to find tools, guides, and important documents.</p>
+
+        <div class="rc-container">
+
+            <!-- Category 1 -->
+            <div class="rc-card">
+                <div class="rc-icon">📘</div>
+                <h3>Guides & Tutorials</h3>
+                <p>Step-by-step instructions to help you understand financial processes easily.</p>
+                <a href="#" class="rc-link">Open Category →</a>
+            </div>
+
+            <!-- Category 2 -->
+            <div class="rc-card">
+                <div class="rc-icon">🧮</div>
+                <h3>Tools & Calculators</h3>
+                <p>Useful calculators to estimate loans, EMI, budgets, and more.</p>
+                <a href="#" class="rc-link">Explore Tools →</a>
+            </div>
+
+            <!-- Category 3 -->
+            <div class="rc-card">
+                <div class="rc-icon">📄</div>
+                <h3>Policies & Documents</h3>
+                <p>Essential forms, policy information, and compliance-related documents.</p>
+                <a href="#" class="rc-link">View Documents →</a>
+            </div>
+
+            <!-- Category 4 -->
+            <div class="rc-card">
+                <div class="rc-icon">❓</div>
+                <h3>FAQs</h3>
+                <p>Answers to the most commonly asked questions by our users.</p>
+                <a href="#" class="rc-link">Read FAQs →</a>
+            </div>
+
+            <!-- Category 5 -->
+            <div class="rc-card">
+                <div class="rc-icon">🎥</div>
+                <h3>Video Resources</h3>
+                <p>Visual guides and short videos for easy understanding of financial topics.</p>
+                <a href="#" class="rc-link">Watch Videos →</a>
+            </div>
+
+            <!-- Category 6 -->
+            <div class="rc-card">
+                <div class="rc-icon">📥</div>
+                <h3>Templates & Downloads</h3>
+                <p>Downloadable checklists, templates, and ready-to-use financial documents.</p>
+                <a href="#" class="rc-link">Download Files →</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="blog-section">
+        <h2 class="section-title">Latest Articles / Insights</h2>
+        <p class="section-subtitle">Stay updated with our latest guides and expert insights.</p>
+
+        <div class="blog-grid">
+
+            <!-- Blog Card 1 -->
+            <div class="blog-card fade-in">
+                <div class="blog-img">
+                    <img src="Images/blog-1.jpg" alt="Blog thumbnail">
+                </div>
+                <div class="blog-content">
+                    <h3 class="blog-title">How to Simplify Your Document Workflow</h3>
+                    <p class="blog-desc">
+                        Learn the easiest method to organize and streamline your document process in 2025.
+                    </p>
+                    <a href="#" class="read-more">Read More →</a>
+                    <p class="blog-date">Published: Feb 3, 2025</p>
+                </div>
+            </div>
+
+            <!-- Blog Card 2 -->
+            <div class="blog-card fade-in">
+                <div class="blog-img">
+                    <img src="Images/blog-2.jpg" alt="Blog thumbnail">
+                </div>
+                <div class="blog-content">
+                    <h3 class="blog-title">Top 5 Tools to Boost Productivity</h3>
+                    <p class="blog-desc">
+                        Explore our recommended tools and calculators for faster decision-making.
+                    </p>
+                    <a href="#" class="read-more">Read More →</a>
+                    <p class="blog-date">Published: Jan 29, 2025</p>
+                </div>
+            </div>
+
+            <!-- Blog Card 3 -->
+            <div class="blog-card fade-in">
+                <div class="blog-img">
+                    <img src="Images/blog-3.jpg" alt="Blog thumbnail">
+                </div>
+                <div class="blog-content">
+                    <h3 class="blog-title">Understanding New Policy Changes</h3>
+                    <p class="blog-desc">
+                        A quick breakdown of the most important updates you need to know.
+                    </p>
+                    <a href="#" class="read-more">Read More →</a>
+                    <p class="blog-date">Published: Jan 18, 2025</p>
+                </div>
+            </div>
+
+            <!-- Blog Card 4 -->
+            <div class="blog-card fade-in">
+                <div class="blog-img">
+                    <img src="Images/blog-4.jpg" alt="Blog thumbnail">
+                </div>
+                <div class="blog-content">
+                    <h3 class="blog-title">Beginner Guide to Legal Documents</h3>
+                    <p class="blog-desc">
+                        A simple explanation of the essential documents everyone should understand.
+                    </p>
+                    <a href="#" class="read-more">Read More →</a>
+                    <p class="blog-date">Published: Jan 10, 2025</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="faq-section">
+    <h2 class="faq-title">FAQs (Common Questions)</h2>
+    <p class="faq-subtitle">Find answers to the most frequently asked questions</p>
+
+    <div class="faq-container">
+
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+            <button class="faq-question">
+                General Queries
+                <span class="arrow">➤</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    These are basic questions customers usually ask about our services,
+                    availability, timelines, and general information.
+                </p>
+            </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+            <button class="faq-question">
+                Document Requirements
+                <span class="arrow">➤</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    The required documents vary based on the service. We will guide you
+                    step-by-step and provide templates if needed.
+                </p>
+            </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+            <button class="faq-question">
+                Service Process
+                <span class="arrow">➤</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Our service process includes requirement submission, consultation,
+                    document verification, processing, and final delivery.
+                </p>
+            </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+            <button class="faq-question">
+                Pricing Questions
+                <span class="arrow">➤</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Pricing depends on the service type and urgency. Contact us for a
+                    transparent and accurate quote.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- ================================
+   FOOTER SECTION
+================================ -->
+    <footer class="as-footer">
+        <div class="as-footer-container">
+
+            <!-- LOGO + ABOUT -->
+            <div class="as-footer-col">
+
+                <!-- Circular Logo -->
+                <div class="as-footer-logo-circle">
+                    <img src="Images/logo.jpeg" alt="AS Financial Logo">
+                </div>
+
+                <p>Your trusted partner for personal, business, and corporate financial solutions.</p>
+
+                <div class="as-social-icons">
+                  <a href="https://www.facebook.com/share/1D57tL7orK/"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/as_financial_services?igsh=MXBtMnhlZW1vOWF0ZQ=="><i class="fab fa-instagram"></i></a>
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="as-footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                  <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="resources.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- LEGAL LINKS -->
+            <div class="as-footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookies Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- CONTACT INFO -->
+            <div class="as-footer-col">
+                <h4>Contact Info</h4>
+                <ul class="as-contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i>Office No.1 , Sr 67, Hissa No.2 Raj Tower Katraj , Pune
+                        411046</li>
+                    <li><a href="tel:+919767681792"><i class="fas fa-phone-alt"></i> +91 97676 81792</a></li>
+                        <!-- WhatsApp Icon (Inline SVG) -->
+<li><a href="https://wa.me/919767681792" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
+  <svg width="21" height="21" viewBox="0 0 24 24" role="img" aria-hidden="true"
+       xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M12.04 2C6.59 2 2.21 6.38 2.21 11.83c0 2.06.66 3.98 1.77 5.55L3 22l4.79-1.52c1.49.82 3.19 1.29 5.01 1.29 5.45 0 9.83-4.38 9.83-9.83S17.49 2 12.04 2Zm5.79 14.16c-.25.71-1.48 1.36-2.04 1.44-.55.08-1.27.12-2.05-.13-.47-.15-1.07-.35-1.85-.73-3.27-1.6-5.39-5.31-5.56-5.55-.16-.23-1.33-1.77-1.33-3.38 0-1.6.84-2.39 1.14-2.72.3-.33.66-.41.88-.41h.64c.21 0 .48.04.73.56.25.52.86 2.05.94 2.21.08.16.13.35.02.57-.11.23-.17.37-.33.57-.16.2-.35.45-.5.6-.16.16-.33.34-.14.66.2.33.88 1.45 1.9 2.35 1.31 1.16 2.41 1.52 2.77 1.68.36.16.57.14.78-.08.21-.23.9-1.05 1.14-1.41.24-.36.49-.3.82-.18.33.12 2.08.98 2.44 1.16.36.18.6.27.68.42.08.16.08.93-.17 1.64Z"/>
+  </svg> WhatsApp
+</a></li>
+                    <li><a href="mailto:asfinancialservices52@gmail.com"><i class="fas fa-envelope"></i> asfinancialservices52@gmail.com </a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="as-footer-bottom">
+            <p>Establish ©2016 | Made With ❤️ Exads IT Solution Pvt Ltd.</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="resources.js"></script>
+</body>
+
+</html>

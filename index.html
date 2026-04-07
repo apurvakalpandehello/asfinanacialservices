@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>AS Financial Services – Top Bar</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="topbar">
+
+        <div class="topbar-left">
+            <a href="tel:+919767681792">📞+91-97676 81792</a>
+            <a href="mailto:asfinancialservices52@gmail.com">✉️ asfinancialservices52@gmail.com</a>
+            <a href="https://maps.app.goo.gl/VCkx4aaWatEnSScSA">🏦 Branch Locator</a>
+        </div>
+
+        <div class="topbar-right">
+            <div class="lang-select">
+                🌐
+                <select id="langSelector">
+                    <option>ENGLISH</option>
+                    <option>MARATHI</option>
+                    <option>HINDI</option>
+                </select>
+            </div>
+
+            <a href="#" id="loginBtn">🔒 Client Login</a>
+        </div>
+
+    </div>
+    <!-- Popup Login Form  -->
+    <!-- MODAL-FORM -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content"> <span class="close">&times;</span>
+            <h2>Client Login</h2>
+            <form> <label for="username">Username</label> <input type="text" id="username" required> <label
+                    for="password">Password</label> <input type="password" id="password" required> <button type="submit"
+                    class="submit-btn">Login</button> </form>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <!-- Logo -->
+            <div class="nav-logo">
+                <img src="Images/logo.jpeg" alt="AS Financial Services Logo">
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+                <!-- CTA -->
+                <li><a href="#applyModal" class="cta-btn"
+                        style="color:#fff; background-color:var(--orange);border-radius: 16px;"
+                        onmouseover="this.style.color='#fff'; this.style.backgroundColor='#003b73 ';"
+                        onmouseout="this.style.color='#fff'; this.style.backgroundColor='var(--orange)';">Apply Now</a>
+                </li>
+            </ul>
+
+            <!-- Hamburger -->
+            <div class="nav-toggle" id="navToggle">
+                ☰
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Your Trusted Partner in Financial Growth</h1>
+            <p class="hero-subtitle">Empowering individuals & businesses with expert financial solutions.</p>
+
+            <div class="hero-buttons">
+                <a href="#applyModal" class="btn-primary">Apply Now</a>
+                <a href="service.html" class="btn-secondary">View Services</a>
+            </div>
+        </div>
+    </section>
+    <!-- ================================
+             MODAL-FORM
+================================ -->
+    <div id="applyModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Application Form</h2>
+
+            <form action="https://formspree.io/f/xrealvnq" method="POST">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="service">Service Interested In</label>
+                <select id="service" name="service">
+                    <option value="Loan">Loan</option>
+                    <option value="Investment">Investment</option>
+                    <option value="Insurance">Insurance</option>
+                </select>
+
+                <button type="submit" class="submit-btn">Submit Application</button>
+            </form>
+        </div>
+    </div>
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="services-title">Our Key Services</h2>
+        <p class="services-subtitle">
+            Empowering individuals and businesses with trusted financial expertise.
+        </p>
+
+        <div class="services-container">
+
+            <!-- Card 1 -->
+            <div class="service-card" data-animate>
+                <h3>Personal Banking</h3>
+                <p>Smart and secure banking solutions tailored for your everyday needs.</p>
+                <a href="#" class="learn-more">Learn More →</a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="service-card" data-animate>
+                <h3>Business Banking</h3>
+                <p>Supporting entrepreneurs and businesses with dedicated banking services.</p>
+                <a href="#" class="learn-more">Learn More →</a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="service-card" data-animate>
+                <h3>Wealth Management</h3>
+                <p>Grow and protect your wealth with expert management strategies.</p>
+                <a href="#" class="learn-more">Learn More →</a>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="service-card" data-animate>
+                <h3>Corporate Solutions</h3>
+                <p>High-level corporate financial services designed for large organizations.</p>
+                <a href="#" class="learn-more">Learn More →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================================
+   CUSTOMER TESTIMONIALS SECTION
+================================ -->
+    <section class="testimonials-section">
+        <div class="testimonials-header">
+            <h2>Customer Testimonials</h2>
+            <p>Real stories from satisfied clients</p>
+        </div>
+
+        <div class="testimonials-container">
+            <!-- Card 1 -->
+            <div class="testimonial-card">
+                <!-- <div class="testimonial-profile">
+                    <img src="Images/team-1.jpg" alt="User 1">
+                </div> -->
+                <p class="testimonial-text">
+                    “Amazing customer service and fast loan approval. Highly recommended!”
+                </p>
+                <h4 class="testimonial-name">Kishor Bhosale</h4>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="testimonial-card">
+                <!-- <div class="testimonial-profile">
+                    <img src="Images/team-2.jpg" alt="User 2">
+                </div> -->
+                <p class="testimonial-text">
+                    “Best financial guidance I've received. They helped me grow my business.”
+                </p>
+                <h4 class="testimonial-name">Ganesh Shinde</h4>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="testimonial-card">
+                <!-- <div class="testimonial-profile">
+                    <img src="Images/team-3.jpg" alt="User 3">
+                </div> -->
+                <p class="testimonial-text">
+                    “Professional team and excellent wealth management strategies.”
+                </p>
+                <h4 class="testimonial-name">Navnath Shinde</h4>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="testimonial-card">
+                <!-- <div class="testimonial-profile">
+                    <img src="Images/team-1.jpg" alt="User 3">
+                </div> -->
+                <p class="testimonial-text">
+                    “Professional team and excellent wealth management strategies.”
+                </p>
+                <h4 class="testimonial-name">Devendra Bakare</h4>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="testimonial-card">
+                <!-- <div class="testimonial-profile">
+                    <img src="Images/team-2.jpg" alt="User 3">
+                </div> -->
+                <p class="testimonial-text">
+                    “Professional team and excellent wealth management strategies.”
+                </p>
+                <h4 class="testimonial-name"> Dipak Pendanekar</h4>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="testimonial-card">
+                <!-- <div class="testimonial-profile">
+                    <img src="Images/team-3.jpg" alt="User 3">
+                </div> -->
+                <p class="testimonial-text">
+                    “Professional team and excellent wealth management strategies.”
+                </p>
+                <h4 class="testimonial-name">Appaso Adhav</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+   LATEST INSIGHTS / BLOG HIGHLIGHTS
+================================ -->
+    <section class="blog-section">
+        <div class="blog-header">
+            <h2>Latest Insights</h2>
+            <p>Stay updated with our financial tips, market insights & guides</p>
+        </div>
+
+        <div class="blog-container">
+
+            <!-- Blog Card 1 -->
+            <div class="blog-card">
+                <img src="Images/LatestInsight.jpg" alt="Finance Tips" class="blog-img">
+                <div class="blog-content">
+                    <h3>Top 5 Finance Tips for 2025</h3>
+                    <p>Practical strategies to help you manage your money smarter this year.</p>
+                    <a href="#" class="blog-readmore">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Blog Card 2 -->
+            <div class="blog-card">
+                <img src="Images/LatestInsight1.jpg" alt="Market Insights" class="blog-img">
+                <div class="blog-content">
+                    <h3>Latest Market Insights</h3>
+                    <p>Understand current market trends and how they impact your investments.</p>
+                    <a href="#" class="blog-readmore">Read More →</a>
+                </div>
+            </div>
+
+            <!-- Blog Card 3 -->
+            <div class="blog-card">
+                <img src="Images/LatestInsight2.jpg" alt="Guides" class="blog-img">
+                <div class="blog-content">
+                    <h3>Beginner’s Guide to Wealth Growth</h3>
+                    <p>Start your financial journey with easy-to-follow expert guidance.</p>
+                    <a href="#" class="blog-readmore">Read More →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================================
+   CALL TO ACTION BANNER SECTION
+================================ -->
+    <section class="cta-banner-section">
+        <div class="cta-banner-content">
+            <h2>Your Financial Future Starts Today</h2>
+            <p>Speak to our expert advisors & take the next big step toward growth.</p>
+
+            <div class="cta-banner-buttons">
+                <a href="https://wa.me/919767681792" target="_blank" class="cta-btn-primary">Speak to a Financial
+                    Advisor</a>
+                <a href="service.html" class="cta-btn-secondary">Open an Account Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+   FOOTER SECTION
+================================ -->
+    <footer class="as-footer">
+        <div class="as-footer-container">
+
+            <!-- LOGO + ABOUT -->
+            <div class="as-footer-col">
+
+                <!-- Circular Logo -->
+                <div class="as-footer-logo-circle">
+                    <img src="Images/logo.jpeg" alt="AS Financial Logo">
+                </div>
+
+                <p>Your trusted partner for personal, business, and corporate financial solutions.</p>
+
+                <div class="as-social-icons">
+                    <a href="https://www.facebook.com/share/1D57tL7orK/"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/as_financial_services?igsh=MXBtMnhlZW1vOWF0ZQ=="><i class="fab fa-instagram"></i></a>
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="as-footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="resources.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- LEGAL LINKS -->
+            <div class="as-footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookies Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- CONTACT INFO -->
+            <div class="as-footer-col">
+                <h4>Contact Info</h4>
+                <ul class="as-contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i>Office No.1 , Sr 67, Hissa No.2 Raj Tower Katraj , Pune
+                        411046</li>
+                    <li><a href="tel:+919767681792"><i class="fas fa-phone-alt"></i> +91 97676 81792</a></li>
+                    <!-- WhatsApp Icon (Inline SVG) -->
+                    <li><a href="https://wa.me/919767681792" aria-label="Chat on WhatsApp" target="_blank"
+                            rel="noopener">
+                            <svg width="21" height="21" viewBox="0 0 24 24" role="img" aria-hidden="true"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path fill="currentColor"
+                                    d="M12.04 2C6.59 2 2.21 6.38 2.21 11.83c0 2.06.66 3.98 1.77 5.55L3 22l4.79-1.52c1.49.82 3.19 1.29 5.01 1.29 5.45 0 9.83-4.38 9.83-9.83S17.49 2 12.04 2Zm5.79 14.16c-.25.71-1.48 1.36-2.04 1.44-.55.08-1.27.12-2.05-.13-.47-.15-1.07-.35-1.85-.73-3.27-1.6-5.39-5.31-5.56-5.55-.16-.23-1.33-1.77-1.33-3.38 0-1.6.84-2.39 1.14-2.72.3-.33.66-.41.88-.41h.64c.21 0 .48.04.73.56.25.52.86 2.05.94 2.21.08.16.13.35.02.57-.11.23-.17.37-.33.57-.16.2-.35.45-.5.6-.16.16-.33.34-.14.66.2.33.88 1.45 1.9 2.35 1.31 1.16 2.41 1.52 2.77 1.68.36.16.57.14.78-.08.21-.23.9-1.05 1.14-1.41.24-.36.49-.3.82-.18.33.12 2.08.98 2.44 1.16.36.18.6.27.68.42.08.16.08.93-.17 1.64Z" />
+                            </svg> WhatsApp
+                        </a></li>
+                    <li><a href="mailto:asfinancialservices52@gmail.com"><i class="fas fa-envelope"></i>
+                            asfinancialservices52@gmail.com </a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="as-footer-bottom">
+            <p>Establish ©2016 | Made With ❤️ Exads IT Solution Pvt Ltd.</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="index.js"></script>
+
+
+</body>
+
+</html>
